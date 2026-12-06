@@ -1,0 +1,30 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Tomcat: FirstServletApplication" type="com.poratu.idea.plugins.tomcat" singleton="false">
+    <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
+    <predefined_log_file enabled="true" id="Tomcat Access Log" />
+    <predefined_log_file id="Tomcat Catalina Log" />
+    <predefined_log_file id="Tomcat Manager Log" />
+    <predefined_log_file id="Tomcat Host Manager Log" />
+    <option name="adminPort" value="8081" />
+    <option name="catalinaBase" value="C:\Program Files\Apache Software Foundation\Tomcat 11.0" />
+    <option name="contextPath" value="/FirstServletApplication" />
+    <option name="docBase" value="D:\DAC_ADV_JAVA\SecondServletProject" />
+    <option name="envOptions">
+      <map />
+    </option>
+    <option name="extraClassPath" value="" />
+    <option name="sslPort" value="80" />
+    <option name="tomcatInfo">
+      <TomcatInfo>
+        <option name="name" value="Apache Tomcat/11.0.29" />
+        <option name="path" value="C:/Program Files/Apache Software Foundation/Tomcat 11.0" />
+        <option name="version" value="11.0.29.0" />
+      </TomcatInfo>
+    </option>
+    <option name="vmOptions" value="" />
+    <module name="secondservletproject" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
