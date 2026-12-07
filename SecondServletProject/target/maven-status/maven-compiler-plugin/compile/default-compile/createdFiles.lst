@@ -1,0 +1,5 @@
+org\utsav\servlet\GetServlet.class
+org\utsav\model\User.class
+org\utsav\servlet\PostServlet.class
+org\utsav\Main.class
+org\utsav\service\UserService.class
